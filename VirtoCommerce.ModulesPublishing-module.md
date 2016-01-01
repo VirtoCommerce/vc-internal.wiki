@@ -1,6 +1,6 @@
 The purpose of this module is to transform modules packages to the Virto Commerce App Store products.
 The module should be installed to the Virto Commerce App Store manager. 
-See: How to add a module to the Virto Commerce manager?
+See: [How to add a module to the Virto Commerce manager?](https://github.com/VirtoCommerce/vc-internal/wiki/How-to-add-a-module-to-the-Virto-Commerce-manager%3F)
 ### There are several steps to transform modules packages to the Virto Commerce App Store catalog products:
 1. Upload modules packages to the packages folder. The packages folder path is configured in the "Packages folder" property of "App Store import" settings. By default the path is "~/App_Data/ModulesPackages".
 2. Go to the Catalog module of Virto Commerce App Store manager.
